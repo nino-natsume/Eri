@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eri-cli"
+version = "0.3.0"
+description = "绘里酱 Eri — 住在终端里的傲娇女友（远程免费对话模型，全屏 TUI）"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+eri = "eri_cli.__main__:main"
+
+[tool.setuptools]
+packages = ["eri_cli"]

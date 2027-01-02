@@ -1,0 +1,1 @@
+{"name":"绘里酱声线-通用","mode":"universal-tsundere","engine":"irodori-cpu 0.2.1","model":"irodori-tts-v5-mf","precision":"int8","codec_decoder":"full","seed":10001,"voice_file":"eri-voice-universal.voice.gguf","instructions":"照れて強がりながら、甘く自然に話す。音の高さはやや高めで澄んだ可愛い音色、明るく元気。自然な息継ぎと停頓、語調の起伏。","reference_clips":3,"mastering":"highpass70 + EQ + comp2.5:1 + loudnorm-16LUFS"}
